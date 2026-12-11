@@ -1,0 +1,9 @@
+# Android
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+# Windows build intermediates
+*.res
+*.o
